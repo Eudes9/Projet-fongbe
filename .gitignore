@@ -1,0 +1,31 @@
+# --- Confidentialité : ne JAMAIS committer ---
+**/consent*
+**/contacts*
+**/*.private.*
+**/private/
+*.m4a
+*.mp3
+*.wav
+*.ogg
+*.opus
+
+# --- Données et modèles : vivent dans un autre dépôt / stockage ---
+data/
+datasets/
+*.csv
+*.tar
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# --- Fichiers lourds de travail ---
+assets/teaser-raw/
+*.mov
+*.prproj
+
+# --- Système ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
